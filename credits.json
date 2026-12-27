@@ -1,0 +1,282 @@
+{
+ "betamax_blank": {
+  "file": "Betamax-blank-front.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Jason Curtis for the Museum of Obsolete Media (\"Please attribute images to the ‘",
+  "source": "https://commons.wikimedia.org/wiki/File:Betamax-blank-front.jpg",
+  "size": [
+   1920,
+   1629
+  ]
+ },
+ "betamax_cassette": {
+  "file": "Betamax Cassette.JPG",
+  "licence": "CC BY-SA 4.0",
+  "author": "Echtner",
+  "source": "https://commons.wikimedia.org/wiki/File:Betamax_Cassette.JPG",
+  "size": [
+   1920,
+   2560
+  ]
+ },
+ "jvc_early_vcr": {
+  "file": "Early JVC VHS videorecorder (3803238887).jpg",
+  "licence": "CC BY 2.0",
+  "author": "tomislav medak",
+  "source": "https://commons.wikimedia.org/wiki/File:Early_JVC_VHS_videorecorder_(3803238887).jpg",
+  "size": [
+   1920,
+   1440
+  ]
+ },
+ "jvc_vhs_cassette": {
+  "file": "JVC-VHS Cassette001.JPG",
+  "licence": "CC BY-SA 3.0",
+  "author": "阪神強いなプラス（Japanese User）",
+  "source": "https://commons.wikimedia.org/wiki/File:JVC-VHS_Cassette001.JPG",
+  "size": [
+   1600,
+   1200
+  ]
+ },
+ "jvc_hr_a592u": {
+  "file": "JVC HR-A592U VCR.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Dillan Payne",
+  "source": "https://commons.wikimedia.org/wiki/File:JVC_HR-A592U_VCR.jpg",
+  "size": [
+   1920,
+   1222
+  ]
+ },
+ "jvc_hr_s5960e": {
+  "file": "JVC HR-S5960E VHS-recorder (crop).jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Santeri Viinamäki",
+  "source": "https://commons.wikimedia.org/wiki/File:JVC_HR-S5960E_VHS-recorder_(crop).jpg",
+  "size": [
+   1920,
+   1288
+  ]
+ },
+ "jvc_t120_back": {
+  "file": "JVC SX Gold T-120 VHS Tape (Back).jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Dillan Payne",
+  "source": "https://commons.wikimedia.org/wiki/File:JVC_SX_Gold_T-120_VHS_Tape_(Back).jpg",
+  "size": [
+   1920,
+   1280
+  ]
+ },
+ "betamax_portable": {
+  "file": "SONY BETAMAX PORTABLE.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "gunnar_maas",
+  "source": "https://commons.wikimedia.org/wiki/File:SONY_BETAMAX_PORTABLE.jpg",
+  "size": [
+   1920,
+   1289
+  ]
+ },
+ "sharp_vhs_vcr": {
+  "file": "Sharp VC-H982 VHS VCR.jpg",
+  "licence": "Public domain",
+  "author": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Sharp_VC-H982_VHS_VCR.jpg",
+  "size": [
+   1576,
+   542
+  ]
+ },
+ "betamax_recorder": {
+  "file": "Sony-Betamax-Recorder.jpg",
+  "licence": "Public domain",
+  "author": "Bettenburg at de.wikipedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony-Betamax-Recorder.jpg",
+  "size": [
+   1632,
+   1224
+  ]
+ },
+ "betamax_sl_c7e": {
+  "file": "Sony Betamax SL-C7E.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Sabung.hamster aka Everyone Sinks Starco aka BxHxTxCx",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_Betamax_SL-C7E.jpg",
+  "size": [
+   1920,
+   1239
+  ]
+ },
+ "betamax_hf150_front": {
+  "file": "Sony Betamax SL-HF150 1.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Hoikka1",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_Betamax_SL-HF150_1.jpg",
+  "size": [
+   1920,
+   820
+  ]
+ },
+ "betamax_hf150_back": {
+  "file": "Sony Betamax SL-HF150 2.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Hoikka1",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_Betamax_SL-HF150_2.jpg",
+  "size": [
+   1920,
+   837
+  ]
+ },
+ "betamax_trinitron": {
+  "file": "Sony Trinitron TV and Betamax VCR combo (2843497697).jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "George Arriola from Potrero Hill, San Francisco, CA, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_Trinitron_TV_and_Betamax_VCR_combo_(2843497697).jpg",
+  "size": [
+   800,
+   600
+  ]
+ },
+ "sony_hq": {
+  "file": "Sony headquarters (crop).jpg",
+  "licence": "CC BY 2.0",
+  "author": "Original version:Shuichi Aizawa, Cropped version:Koh-etsu",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_headquarters_(crop).jpg",
+  "size": [
+   1280,
+   1280
+  ]
+ },
+ "betamax_three": {
+  "file": "Three betamax vcrs.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "User Franny Wentzel on en.wikipedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Three_betamax_vcrs.jpg",
+  "size": [
+   525,
+   500
+  ]
+ },
+ "akio_morita_72": {
+  "file": "Akio Morita e Laudo Natel (1972).jpg",
+  "licence": "Public domain",
+  "author": "Avelino Ginjo",
+  "source": "https://commons.wikimedia.org/wiki/File:Akio_Morita_e_Laudo_Natel_(1972).jpg",
+  "size": [
+   1920,
+   1978
+  ]
+ },
+ "blockbuster_anchorage": {
+  "file": "Anchorage Blockbuster video store (41894012562).jpg",
+  "licence": "CC BY 2.0",
+  "author": "Jon Konrath from Oakland, USA",
+  "source": "https://commons.wikimedia.org/wiki/File:Anchorage_Blockbuster_video_store_(41894012562).jpg",
+  "size": [
+   1920,
+   1440
+  ]
+ },
+ "blockbuster_closed": {
+  "file": "BlockBuster-Video-Store-Closed.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:BlockBuster-Video-Store-Closed.jpg",
+  "size": [
+   1920,
+   1286
+  ]
+ },
+ "blockbuster_closing": {
+  "file": "Blockbuster Video closing sale -02- (9719273896).jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Ben Schumin from Montgomery Village, Maryland, USA",
+  "source": "https://commons.wikimedia.org/wiki/File:Blockbuster_Video_closing_sale_-02-_(9719273896).jpg",
+  "size": [
+   1920,
+   1440
+  ]
+ },
+ "blockbuster_interior": {
+  "file": "Interior of last Blockbuster Video.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Coasterlover1994",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_last_Blockbuster_Video.jpg",
+  "size": [
+   1920,
+   933
+  ]
+ },
+ "jack_valenti": {
+  "file": "Jack Valenti and friends with the President.jpg",
+  "licence": "Public domain",
+  "author": "Cecil W. Stoughton",
+  "source": "https://commons.wikimedia.org/wiki/File:Jack_Valenti_and_friends_with_the_President.jpg",
+  "size": [
+   1920,
+   1548
+  ]
+ },
+ "akio_morita": {
+  "file": "Morita Akio.jpg",
+  "licence": "Public domain",
+  "author": "プレジデント社　撮影者不明",
+  "source": "https://commons.wikimedia.org/wiki/File:Morita_Akio.jpg",
+  "size": [
+   650,
+   1042
+  ]
+ },
+ "betacam_300ap": {
+  "file": "Sony BVW-300AP 20040307.jpg",
+  "licence": "Public domain",
+  "author": "Teleregio",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_BVW-300AP_20040307.jpg",
+  "size": [
+   1920,
+   1440
+  ]
+ },
+ "betacam_d600p": {
+  "file": "Sony BVW-D600P Betacam SP.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "iixorbiusii",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_BVW-D600P_Betacam_SP.jpg",
+  "size": [
+   1920,
+   1277
+  ]
+ },
+ "betacam_sx_01": {
+  "file": "Sony Betacam SX 01.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Uediver",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_Betacam_SX_01.jpg",
+  "size": [
+   1920,
+   1069
+  ]
+ },
+ "betacam_sx_side": {
+  "file": "Sony Betacam SX Side View.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Uediver",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_Betacam_SX_Side_View.jpg",
+  "size": [
+   1920,
+   1099
+  ]
+ },
+ "supreme_court": {
+  "file": "US Supreme Court.JPG",
+  "licence": "CC BY-SA 3.0",
+  "author": "Photo by Mr. Kjetil Ree.",
+  "source": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG",
+  "size": [
+   1920,
+   1440
+  ]
+ }
+}

@@ -1,0 +1,452 @@
+{
+  "duration": 902.5,
+  "audio": "voiceover.mp3",
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "betamax_blank",
+        "jvc_vhs_cassette",
+        "jvc_early_vcr",
+        "betamax_recorder",
+        "blockbuster_interior",
+        "betacam_300ap"
+      ],
+      "target": "betamax_sl_c7e",
+      "year": {
+        "text": "1976",
+        "at": 1.1
+      },
+      "sub": "Tokyo \u00b7 Japan"
+    },
+    {
+      "type": "living",
+      "start": 6.8,
+      "in": "cut",
+      "image": "betamax_sl_c7e",
+      "label": "Sony Betamax \u2014 Tokyo, Autumn 1976",
+      "label_at": 7.3,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 26.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "akio_morita",
+          "label": "Akio Morita, Sony"
+        },
+        {
+          "img": "betamax_cassette",
+          "label": "Betamax L-750 tape"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Sleek black cassette",
+          "at": 29.6
+        },
+        {
+          "text": "Sharper picture",
+          "at": 34.0
+        },
+        {
+          "text": "JVC brings VHS",
+          "at": 54.6
+        }
+      ],
+      "foot": "Sony vs JVC - autumn 1976"
+    },
+    {
+      "type": "title",
+      "start": 89.0,
+      "in": "bfly",
+      "title": "THE FORMAT WAR",
+      "sub": "VHS  vs.  Betamax",
+      "at": 89.2,
+      "sub_at": 91.4
+    },
+    {
+      "type": "year",
+      "start": 100.0,
+      "in": "cut",
+      "image": "betamax_recorder",
+      "year": {
+        "text": "1975",
+        "at": 105.0,
+        "side": "right",
+        "info": "First home Betamax deck hits shelves"
+      },
+      "foot": "Before the VCR, television vanished when it aired"
+    },
+    {
+      "type": "postcard",
+      "start": 135.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "betamax_trinitron",
+          "label": "Sony Trinitron console"
+        },
+        {
+          "img": "sony_hq",
+          "label": "Sony headquarters"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Price: $2,295 console",
+          "at": 142.0
+        },
+        {
+          "text": "One fatal flaw:",
+          "at": 162.3
+        },
+        {
+          "text": "Max time: 60 minutes",
+          "at": 174.0
+        }
+      ],
+      "foot": "Coat-pocket tape vs 2-hour movies"
+    },
+    {
+      "type": "living",
+      "start": 198.0,
+      "in": "cut",
+      "image": "jvc_early_vcr",
+      "label": "JVC Yokohama Lab \u2014 The VHS Matrix",
+      "label_at": 198.6,
+      "zoom": 1.07,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 220.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "jvc_vhs_cassette",
+          "label": "JVC VHS cassette"
+        },
+        {
+          "img": "betamax_three",
+          "label": "Stacked Beta decks"
+        }
+      ],
+      "lines": [
+        {
+          "text": "VHS Manifesto",
+          "at": 220.5
+        },
+        {
+          "text": "2+ hours recording",
+          "at": 229.0
+        },
+        {
+          "text": "Easy to license",
+          "at": 238.0
+        }
+      ],
+      "foot": "Shizuo Takano & Yuma Shiraishi"
+    },
+    {
+      "type": "title",
+      "start": 248.5,
+      "in": "bfly",
+      "title": "HR-3300",
+      "sub": "The Engineering Duel",
+      "at": 248.7,
+      "sub_at": 250.2
+    },
+    {
+      "type": "living",
+      "start": 260.0,
+      "in": "cut",
+      "image": "betamax_portable",
+      "label": "Helical-Scan Azimuth \u2014 U-Load vs. M-Load",
+      "label_at": 260.6,
+      "zoom": 1.06,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 304.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "betamax_hf150_front",
+          "label": "Sony Beta Hi-Fi front"
+        },
+        {
+          "img": "betamax_hf150_back",
+          "label": "Sony Beta Hi-Fi back"
+        }
+      ],
+      "lines": [
+        {
+          "text": "U-load: continuous",
+          "at": 306.0
+        },
+        {
+          "text": "M-load: faster swap",
+          "at": 316.4
+        },
+        {
+          "text": "Simpler to build",
+          "at": 328.0
+        }
+      ],
+      "foot": "Precision vs mass manufacturing"
+    },
+    {
+      "type": "title",
+      "start": 344.5,
+      "in": "bfly",
+      "title": "MATSUSHITA",
+      "sub": "The Factory Floor Verdict",
+      "at": 344.7,
+      "sub_at": 346.2
+    },
+    {
+      "type": "postcard",
+      "start": 353.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "akio_morita_72",
+          "label": "Akio Morita in 1972"
+        },
+        {
+          "img": "betamax_blank",
+          "label": "Blank Betamax tape"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Matsushita decision",
+          "at": 353.5
+        },
+        {
+          "text": "Sony lobbies hard",
+          "at": 360.5
+        },
+        {
+          "text": "Founder backs VHS",
+          "at": 399.6
+        }
+      ],
+      "foot": "Panasonic muscle joins JVC"
+    },
+    {
+      "type": "title",
+      "start": 408.5,
+      "in": "bfly",
+      "title": "THE ALLIANCE",
+      "sub": "Open Blueprints vs. Locked Castle",
+      "at": 408.7,
+      "sub_at": 410.2
+    },
+    {
+      "type": "living",
+      "start": 420.0,
+      "in": "cut",
+      "image": "jvc_hr_a592u",
+      "label": "Hitachi, Sharp, Mitsubishi & RCA Join VHS",
+      "label_at": 420.6,
+      "zoom": 1.07,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 458.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "sharp_vhs_vcr",
+          "label": "Sharp VHS Hi-Fi deck"
+        },
+        {
+          "img": "jvc_hr_s5960e",
+          "label": "JVC Super VHS deck"
+        }
+      ],
+      "lines": [
+        {
+          "text": "RCA asks for 4 hours",
+          "at": 460.0
+        },
+        {
+          "text": "LP/EP modes born",
+          "at": 468.0
+        },
+        {
+          "text": "Retail army arrives",
+          "at": 487.0
+        }
+      ],
+      "foot": "Every major store stocked VHS"
+    },
+    {
+      "type": "year",
+      "start": 522.0,
+      "in": "cut",
+      "image": "supreme_court",
+      "year": {
+        "text": "1984",
+        "at": 554.3,
+        "side": "left",
+        "info": "Sony wins 5-4 at the Supreme Court"
+      },
+      "foot": "Home recording becomes legal forever"
+    },
+    {
+      "type": "postcard",
+      "start": 535.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "jack_valenti",
+          "label": "Jack Valenti, MPAA"
+        },
+        {
+          "img": "jvc_t120_back",
+          "label": "VHS T-120 tape back"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Universal vs Sony",
+          "at": 535.5
+        },
+        {
+          "text": "Valenti fights VCR",
+          "at": 537.0
+        },
+        {
+          "text": "Network effect hits",
+          "at": 592.0
+        }
+      ],
+      "foot": "More homes meant more VHS shelves"
+    },
+    {
+      "type": "title",
+      "start": 608.5,
+      "in": "bfly",
+      "title": "FRIDAY NIGHT",
+      "sub": "Blockbuster & The Rental Boom",
+      "at": 608.7,
+      "sub_at": 610.5
+    },
+    {
+      "type": "living",
+      "start": 618.0,
+      "in": "cut",
+      "image": "blockbuster_interior",
+      "label": "Inside Blockbuster Video \u2014 The VHS Empire",
+      "label_at": 618.6,
+      "zoom": 1.08,
+      "pan": 28,
+      "dark": 0.08
+    },
+    {
+      "type": "plates",
+      "start": 660.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "blockbuster_anchorage",
+          "ring_at": 660.9
+        },
+        {
+          "img": "blockbuster_closing",
+          "ring_at": 661.5
+        },
+        {
+          "img": "blockbuster_closed",
+          "ring_at": 662.1
+        }
+      ],
+      "card": {
+        "head": "RENTAL ECONOMICS",
+        "at": 661.0,
+        "lines": [
+          "$89 wholesale rental tapes",
+          "$19.95 sell-through hits",
+          "9,000+ Blockbuster stores",
+          "1 survivor left: Bend, OR"
+        ]
+      }
+    },
+    {
+      "type": "year",
+      "start": 763.0,
+      "in": "cut",
+      "image": "betacam_300ap",
+      "year": {
+        "text": "1988",
+        "at": 764.1,
+        "side": "right",
+        "info": "Sony begins selling VHS recorders"
+      },
+      "foot": "Final Betamax tapes halted March 2016"
+    },
+    {
+      "type": "living",
+      "start": 795.0,
+      "in": "cut",
+      "image": "betacam_d600p",
+      "label": "Sony Betacam \u2014 King of Broadcast TV News",
+      "label_at": 795.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "plates",
+      "start": 822.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "betacam_sx_01",
+          "ring_at": 822.9
+        },
+        {
+          "img": "betacam_sx_side",
+          "ring_at": 823.5
+        }
+      ],
+      "card": {
+        "head": "NEXT FORMAT WARS",
+        "at": 823.0,
+        "lines": [
+          "Blu-ray crushes HD DVD",
+          "DVD & streaming sweep VHS",
+          "USB-C vs Lightning",
+          "Platforms beat solo labs"
+        ]
+      }
+    },
+    {
+      "type": "endcard",
+      "start": 897.5,
+      "in": "tvoff",
+      "title": "THE FORMAT WAR",
+      "sub": "VHS vs. Betamax  \u00b7  A Documentary Essay"
+    }
+  ]
+}
